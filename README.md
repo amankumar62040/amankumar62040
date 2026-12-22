@@ -29,7 +29,7 @@
 
 | 🌍 Enterprise Platforms | 🏆 SIH Finalist | 🎓 Education | 💼 Developer Since |
 |:---:|:---:|:---:|:---:|
-| **7+** | **2023 & 2024** | **B.Tech CSE** | **2023** |
+| **15+** | **2023 & 2024** | **B.Tech CSE** | **2023** |
 
 </div>
 
