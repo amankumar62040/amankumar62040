@@ -426,6 +426,10 @@ Central Biodiversity Monitoring System
 
 **Stack:** Angular · Node.js · MongoDB · AWS
 
+<br/>
+
+[![View Platform](https://img.shields.io/badge/View_Platform-6C63FF?style=for-the-badge)](https://cbms-staging.itechmission.org/home/)
+
 </td>
 <td width="50%" valign="top">
 
@@ -573,7 +577,7 @@ Front-End Development
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=amankumar62040&bg_color=0D1117&color=6C63FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=amankumar62040&bg_color=0D1117&color=6C63FF&line=00D9FF&point=FFFFFF&area=true&area_color=6C63FF&hide_border=true&custom_title=My%20Coding%20Activity" width="100%" alt="GitHub Activity Graph"/>
 
 </div>
 
